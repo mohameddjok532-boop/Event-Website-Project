@@ -1,0 +1,312 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "arial" sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+.container{
+    width: 80%;
+    max-width: 1200px;
+    margin: 0;
+    overflow: hidden;
+}
+header{
+    background-color: #2c3e50;
+    color: #fff;
+    padding: 20px 0;
+    position: fixed;
+    width: 100%;
+}
+
+header .container{
+    display: flex;
+    justify-content: space-between;
+}
+.logo h1{
+    padding-left: 30px;
+    font-size: 1.8em;
+}
+.logo span{
+    color: #3498DB;
+}
+ nav ul{
+    display: flex;
+    list-style: none;
+}
+nav li{
+    margin-left:2em;
+}
+nav a{
+    color: #fff;
+    text-decoration:none;
+    font-size: 1em;
+        transition: color 0.5s;
+}
+nav a:hover{
+    color: #3498DB;
+    text-decoration: underline;
+}
+section{
+    padding: 80px 0;
+    padding-left: 30px;
+
+}
+#hero{
+
+    background: linear-gradient(rgba(44,62,80,0.7),rgba(44,62,80,0.7)),url('london.jpg');
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+}
+.hero-container h2{
+    font-size: 3rem;
+    margin-bottom: 20px;
+
+}
+.hero-container p{
+    font-size: 1.5;
+    margin-bottom: 10px;
+}
+.hero-container .event-date{
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+.btn{
+    background: #2212d9;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    display: inline-block;
+    border-radius:5px;
+    font-size: 1.2rem;
+    transition: background 0.5s;
+}
+.hero-container .btn:hover{
+    background: #3498DB;
+}
+.section-title{
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: #2c3e50;
+
+}
+.about-content{
+    display: flex;
+    flex-wrap: wrap;
+}
+.about-text{
+    flex: 1;
+    min-width: 300px;
+    margin-right: 50px;
+}
+.detail-event{
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+.about-text p{
+    margin-bottom: 30px;
+    font-size: 1.2rem;
+}
+.detail{
+
+    background:#f3ebeb;
+    margin-bottom: 20px;  
+    width: 100%;
+    padding: 20px;
+    border-radius: 5px;
+}
+  
+.detail-event h2{
+    color: #3498DB;
+    padding-bottom: 0.5rem;
+}
+#schedule{
+    background: #f0eeee;
+}
+.day{
+    margin-bottom: 40px;
+}
+.day h3{
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+.schedule-table{
+    width: 100%;
+    border-collapse: collapse;
+}
+.schedule-table th{
+    background: #1470c0;
+    color: #fff;
+}
+.schedule-table th ,.schedule-table td{
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom:1px solid  #333;
+}
+.schedule-table tr:nth-child(even){
+    background-color: #d8d2d2;
+}
+.schedule-table tr:hover{
+    background-color: #817ec9;
+}
+.container-form{
+    background-color: #fff;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    width: 700px;
+    padding: 30px;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+.form-group{
+    padding-bottom: 20px;
+}
+label{
+    display: block;
+    padding-bottom: 8px;
+    font-weight: bold;
+}
+input[type="text"],input[type="email"],input[type="tel"],select,textarea{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+select{
+    height: 45px;
+}
+.checkbox-group label{
+    display: inline;
+    font-weight: normal;
+    margin-left: 8px;
+}
+.checkbox-group{
+    margin-bottom: 10px;
+}
+button[type="submit"]{
+    width: 100%;
+    cursor: pointer;
+    margin-top: 10px;
+}
+@media(max-width:760px){
+header .container{
+    flex-direction: column;
+}
+.logo{
+    margin-bottom: 15px;
+}
+nav ul{
+    flex-direction: column;
+    text-align: center;
+ }
+ nav li{
+    margin: 10px 0;
+ }
+.about-text{
+    margin-right: 0;
+    margin-bottom: 15px;
+}
+.schedule-table{
+    font-size: 0.8rem;
+}
+.schedule-table th ,.schedule-table td{
+    padding: 8px;
+}
+}
+
+@media(max-width:480px){
+
+.section-title{
+   font-size: 2rem;
+    }
+.hero-container h2{
+    font-size: 1.8rem;
+}
+.schedule-table{
+    font-size: 0.8rem;
+}
+.schedule-table th ,.schedule-table td{
+    padding: 6px;
+}
+}
+footer{
+    background-color: #2c3e50;
+    color: #fff;
+    padding: 20px;
+}
+footer .footer-content{
+    display: flex;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+
+}
+.footer-logo,.footer-links,.footer-contact{
+    flex: 1;
+}
+.footer-logo h3{
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+.footer-logo span{
+    color: #1470c0;
+}
+.footer-links h4,.footer-contact h4{
+    font-size: 1.2rem;
+    color: #3498DB;
+    margin-bottom:15px ;
+}
+.footer-links ul{
+    list-style: none;
+}
+.footer-links li{
+    margin-bottom: 15px;
+}
+.footer-links li a{
+    color: #fff;
+    text-decoration: none;
+    transition: 0.5s;
+}
+.footer-links li a:hover{
+        color: #1470c0;
+}
+.social-icon{
+    display: inline-block;
+    width:35px;
+    background-color: #fff;
+    color: #2c3e50;
+    text-decoration: none;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 35px;
+    margin-right: 10px;
+    font-weight: bold;
+    transition: 0.5s;
+}
+.social-icon:hover{
+    background-color: #1470c0;
+    color:#fff
+}
+.footer-bottom{
+    text-align: center;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+
+}
+@media(max-width:760px){
+    .footer-content{
+        flex-direction:column;
+        
+    }
+}
